@@ -1,0 +1,206 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>23 · Scan QR Code — Manujothi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#174B3D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E6F4EC',
+        'on-primary-container': '#002018',
+        'accent': '#C6A15B',
+        'on-accent': '#271900',
+        'accent-container': '#FFEFD7',
+        'on-accent-container': '#412D00',
+        'background': '#FAF7F0',
+        'on-background': '#202C27',
+        'surface': '#FFFFFF',
+        'on-surface': '#202C27',
+        'surface-container-low': '#F5F1E8',
+        'surface-container': '#EFEAE0',
+        'on-surface-variant': '#67706B',
+        'outline': '#E3E6E1',
+        'outline-variant': '#C0C9C3',
+        'success': '#287A4B',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EC',
+        'on-success-container': '#00210E',
+        'error': '#B42318',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690001',
+        'reader-light-bg': '#FFFFFF',
+        'reader-light-text': '#202C27',
+        'reader-sepia-bg': '#F4ECD8',
+        'reader-sepia-text': '#3B2F23',
+        'reader-dark-bg': '#181C1A',
+        'reader-dark-text': '#E6E8E6',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'page': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'reader': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'nav-label': ['11px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'reader-sm': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'reader-md': ['19px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'reader-lg': ['20px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'regional-title': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'regional-body': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface-container-low font-body text-on-background">
+  <div class="min-h-[884px] w-full max-w-[440px] mx-auto bg-background flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Native Status Bar -->
+    <div class="px-page pt-md pb-sm flex items-center justify-between text-on-surface" aria-hidden="true">
+      <span data-design-text-token="label-md" class="text-label-md tabular-nums">9:41</span>
+      <div class="flex items-center gap-xs">
+        <span class="material-symbols-outlined text-[16px]">signal_cellular_alt</span>
+        <span class="material-symbols-outlined text-[16px]">wifi</span>
+        <span class="material-symbols-outlined text-[18px]">battery_full</span>
+      </div>
+    </div>
+
+    <!-- Top Bar -->
+    <header class="px-page py-sm flex items-center justify-between">
+      <a href="../07-sign-in/SignIn.html" aria-label="Go back" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface border border-outline text-on-surface">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <span data-design-text-token="label-md" class="text-label-md text-on-surface-variant">Scan QR Code</span>
+      <div class="w-10"></div>
+    </header>
+
+    <main class="flex-1 px-page py-lg flex flex-col justify-between gap-xl">
+      <section class="flex flex-col gap-lg">
+        <div class="flex flex-col gap-xs">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-background">Link Secondary Device</h1>
+          <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">Align the QR code displayed on your Primary device inside the frame.</p>
+        </div>
+
+        <!-- State Switcher -->
+        <div class="grid grid-cols-4 gap-xs bg-surface-container-low p-xs rounded-md border border-outline">
+          <button type="button" onclick="setScanState(&#39;camera&#39;)" class="scan-tab py-xs px-xs rounded-sm bg-surface text-on-surface text-label-sm font-medium border border-outline">Camera</button>
+          <button type="button" onclick="setScanState(&#39;verifying&#39;)" class="scan-tab py-xs px-xs rounded-sm text-on-surface-variant text-label-sm font-medium">Verifying</button>
+          <button type="button" onclick="setScanState(&#39;invalid&#39;)" class="scan-tab py-xs px-xs rounded-sm text-on-surface-variant text-label-sm font-medium">Expired</button>
+          <button type="button" onclick="setScanState(&#39;success&#39;)" class="scan-tab py-xs px-xs rounded-sm text-on-surface-variant text-label-sm font-medium">Linked</button>
+        </div>
+
+        <!-- Camera Viewfinder -->
+        <div id="scan-camera" class="w-full aspect-square rounded-lg bg-on-surface text-surface flex flex-col items-center justify-center p-xl relative overflow-hidden">
+          <div class="w-52 h-52 border-2 border-accent rounded-lg flex items-center justify-center">
+            <span class="material-symbols-outlined text-accent text-[40px]" aria-hidden="true">qr_code_scanner</span>
+          </div>
+          <span data-design-text-token="label-md" class="text-label-md text-surface/80 mt-lg">Searching for QR code...</span>
+        </div>
+
+        <!-- Verifying State -->
+        <div id="scan-verifying" hidden class="bg-surface border border-outline rounded-lg p-2xl flex flex-col items-center text-center gap-md">
+          <span class="material-symbols-outlined text-primary text-[36px] animate-spin" aria-hidden="true">progress_activity</span>
+          <span data-design-text-token="title-md" class="text-title-md text-on-surface">Authorizing Device</span>
+          <span data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">Validating subscription and synchronizing reading progress...</span>
+        </div>
+
+        <!-- Invalid / Expired QR Recovery -->
+        <div id="scan-invalid" hidden class="bg-error-container text-on-error-container rounded-lg p-xl flex flex-col items-center text-center gap-md">
+          <span class="material-symbols-outlined text-[36px]" aria-hidden="true">error</span>
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="title-md" class="text-title-md">Invalid or Expired QR Code</span>
+            <span data-design-text-token="body-sm" class="text-body-sm">Generate a fresh QR code on your Primary device and scan again.</span>
+          </div>
+          <a href="../43-qr-linking-failed/QrLinkingFailed.html" class="inline-flex items-center justify-center min-h-[48px] px-xl rounded-md bg-surface text-on-surface border border-outline text-label-lg">View Failure &amp; Recovery</a>
+        </div>
+
+        <!-- Success State -->
+        <div id="scan-success" hidden class="bg-surface border border-outline rounded-lg p-xl flex flex-col items-center text-center gap-md">
+          <span class="material-symbols-outlined text-success text-[40px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="title-md" class="text-title-md text-on-surface">Device Linked Successfully</span>
+            <span data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">This device is now authorized as a <span class="text-on-surface font-medium">Secondary device</span>. Your books and progress are ready.</span>
+          </div>
+          <a href="../14-home-dashboard/HomeDashboard.html" class="inline-flex items-center justify-center w-full min-h-[52px] px-xl rounded-md bg-primary text-on-primary text-label-lg">Continue to Home</a>
+        </div>
+      </section>
+
+      <footer class="pb-lg text-center">
+        <a href="../24-device-replacement/DeviceReplacement.html" data-design-text-token="label-md" class="text-label-md text-primary hover:underline">Simulate Device Limit Reached →</a>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    function setScanState(state) {
+      document.getElementById('scan-camera').hidden = state !== 'camera';
+      document.getElementById('scan-verifying').hidden = state !== 'verifying';
+      document.getElementById('scan-invalid').hidden = state !== 'invalid';
+      document.getElementById('scan-success').hidden = state !== 'success';
+      const order = ['camera', 'verifying', 'invalid', 'success'];
+      document.querySelectorAll('.scan-tab').forEach((btn, idx) => {
+        const active = order[idx] === state;
+        btn.className = active
+          ? "scan-tab py-xs px-xs rounded-sm bg-surface text-on-surface text-label-sm font-medium border border-outline"
+          : "scan-tab py-xs px-xs rounded-sm text-on-surface-variant text-label-sm font-medium";
+      });
+    }
+  </script>
+
+
+</body></html>

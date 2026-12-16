@@ -1,0 +1,253 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>35 · Device Details &amp; Actions — Manujothi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#174B3D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E6F4EC',
+        'on-primary-container': '#002018',
+        'accent': '#C6A15B',
+        'on-accent': '#271900',
+        'accent-container': '#FFEFD7',
+        'on-accent-container': '#412D00',
+        'background': '#FAF7F0',
+        'on-background': '#202C27',
+        'surface': '#FFFFFF',
+        'on-surface': '#202C27',
+        'surface-container-low': '#F5F1E8',
+        'surface-container': '#EFEAE0',
+        'on-surface-variant': '#67706B',
+        'outline': '#E3E6E1',
+        'outline-variant': '#C0C9C3',
+        'success': '#287A4B',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EC',
+        'on-success-container': '#00210E',
+        'error': '#B42318',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690001',
+        'reader-light-bg': '#FFFFFF',
+        'reader-light-text': '#202C27',
+        'reader-sepia-bg': '#F4ECD8',
+        'reader-sepia-text': '#3B2F23',
+        'reader-dark-bg': '#181C1A',
+        'reader-dark-text': '#E6E8E6',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'page': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'reader': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'nav-label': ['11px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'reader-sm': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'reader-md': ['19px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'reader-lg': ['20px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'regional-title': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'regional-body': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface-container-low font-body text-on-background">
+  <div class="min-h-[884px] w-full max-w-[440px] mx-auto bg-background flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Native Status Bar -->
+    <div class="px-page pt-md pb-sm flex items-center justify-between text-on-surface" aria-hidden="true">
+      <span data-design-text-token="label-md" class="text-label-md tabular-nums">9:41</span>
+      <div class="flex items-center gap-xs">
+        <span class="material-symbols-outlined text-[16px]">signal_cellular_alt</span>
+        <span class="material-symbols-outlined text-[16px]">wifi</span>
+        <span class="material-symbols-outlined text-[18px]">battery_full</span>
+      </div>
+    </div>
+
+    <!-- Top Bar -->
+    <header class="px-page py-sm flex items-center justify-between">
+      <a href="../21-linked-devices/LinkedDevices.html" aria-label="Back to Linked Devices" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface border border-outline text-on-surface">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <span data-design-text-token="label-md" class="text-label-md text-on-surface-variant">Device Details</span>
+      <div class="w-10"></div>
+    </header>
+
+    <main class="flex-1 px-page py-md flex flex-col justify-between gap-lg pb-xl">
+      <section class="flex flex-col gap-lg">
+        <!-- State Preview Switcher -->
+        <div class="flex items-center gap-xs bg-surface-container-low p-xs rounded-md border border-outline" role="tablist" aria-label="Device status preview">
+          <button type="button" onclick="setDevState(&#39;authorized&#39;)" class="dev-tab flex-1 py-xs px-sm rounded-sm bg-surface text-on-surface text-label-sm font-medium border border-outline">Authorized</button>
+          <button type="button" onclick="setDevState(&#39;deactivated&#39;)" class="dev-tab flex-1 py-xs px-sm rounded-sm text-on-surface-variant text-label-sm font-medium">Deactivated</button>
+          <button type="button" onclick="setDevState(&#39;inactive90&#39;)" class="dev-tab flex-1 py-xs px-sm rounded-sm text-on-surface-variant text-label-sm font-medium">90-Day Rule</button>
+        </div>
+
+        <!-- Device Summary -->
+        <article class="bg-surface border border-outline rounded-lg p-lg flex flex-col gap-md">
+          <div class="flex items-start justify-between gap-md">
+            <div class="flex items-center gap-md">
+              <span class="w-11 h-11 rounded-md bg-primary-container text-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">tablet_mac</span>
+              </span>
+              <div class="flex flex-col">
+                <h1 data-design-text-token="title-lg" class="text-title-lg text-on-surface">iPad Air (5th Gen)</h1>
+                <span data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">Secondary Device · iPadOS</span>
+              </div>
+            </div>
+            <span id="dev-status-badge" data-design-text-token="label-sm" class="px-sm py-xs rounded-full bg-success-container text-on-success-container text-label-sm">Authorized</span>
+          </div>
+
+          <div class="pt-md border-t border-outline flex flex-col gap-xs text-body-sm tabular-nums">
+            <div class="flex justify-between">
+              <span class="text-on-surface-variant">Last Login</span>
+              <span class="text-on-surface">10 Dec 2026</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-on-surface-variant">Last Active</span>
+              <span id="dev-last-active" class="text-on-surface">2 hours ago</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Deactivated / 90-Day Banner -->
+        <div id="dev-alert" hidden role="alert" class="bg-error-container text-on-error-container rounded-lg p-md flex items-start gap-sm">
+          <span class="material-symbols-outlined text-[20px] shrink-0 mt-xs" aria-hidden="true">gpp_bad</span>
+          <span id="dev-alert-text" data-design-text-token="body-sm" class="text-body-sm"></span>
+        </div>
+
+        <!-- Transfer Success -->
+        <div id="transfer-done" hidden class="bg-success-container text-on-success-container rounded-lg p-md flex items-center gap-sm">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="body-sm" class="text-body-sm">Primary ownership transferred. Previous Primary device signed out.</span>
+        </div>
+      </section>
+
+      <footer id="dev-actions" class="flex flex-col gap-sm">
+        <button type="button" onclick="document.getElementById(&#39;transfer-dialog&#39;).showModal()" class="w-full min-h-[52px] px-xl rounded-md bg-primary text-on-primary font-label text-label-lg hover:opacity-90">
+          Make Primary Device
+        </button>
+        <button type="button" onclick="document.getElementById(&#39;signout-dev-dialog&#39;).showModal()" class="w-full min-h-[52px] px-xl rounded-md bg-surface border border-outline text-error font-label text-label-lg hover:bg-error-container/30">
+          Remote Sign Out
+        </button>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Transfer Primary Confirmation -->
+  <dialog id="transfer-dialog" class="bg-surface border border-outline rounded-xl p-xl max-w-sm w-[calc(100%-40px)]">
+    <h2 data-design-text-token="title-md" class="text-title-md text-on-surface mb-sm">Transfer Primary Ownership?</h2>
+    <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant mb-lg">iPad Air (5th Gen) will become your Primary device, and your previous Primary device will be signed out after syncing reading progress.</p>
+    <div class="flex justify-end gap-md">
+      <button type="button" onclick="document.getElementById(&#39;transfer-dialog&#39;).close()" class="min-h-[48px] px-lg rounded-md border border-outline text-on-surface text-label-lg">Cancel</button>
+      <button type="button" onclick="document.getElementById(&#39;transfer-dialog&#39;).close(); document.getElementById(&#39;transfer-done&#39;).hidden = false;" class="min-h-[48px] px-lg rounded-md bg-primary text-on-primary text-label-lg">Confirm Transfer</button>
+    </div>
+  </dialog>
+
+  <!-- Remote Sign Out Confirmation -->
+  <dialog id="signout-dev-dialog" class="bg-surface border border-outline rounded-xl p-xl max-w-sm w-[calc(100%-40px)]">
+    <h2 data-design-text-token="title-md" class="text-title-md text-on-surface mb-sm">Sign Out This Device?</h2>
+    <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant mb-lg">Authorization will be revoked immediately. If the device is offline, it will deactivate on its next launch.</p>
+    <div class="flex justify-end gap-md">
+      <button type="button" onclick="document.getElementById(&#39;signout-dev-dialog&#39;).close()" class="min-h-[48px] px-lg rounded-md border border-outline text-on-surface text-label-lg">Cancel</button>
+      <button type="button" onclick="document.getElementById(&#39;signout-dev-dialog&#39;).close(); setDevState(&#39;deactivated&#39;);" class="min-h-[48px] px-lg rounded-md bg-error text-on-error text-label-lg">Sign Out Device</button>
+    </div>
+  </dialog>
+
+  <script>
+    function setDevState(state) {
+      const badge = document.getElementById('dev-status-badge');
+      const alertBox = document.getElementById('dev-alert');
+      const alertText = document.getElementById('dev-alert-text');
+      const lastActive = document.getElementById('dev-last-active');
+      const actions = document.getElementById('dev-actions');
+
+      if (state === 'authorized') {
+        badge.textContent = 'Authorized';
+        badge.className = 'px-sm py-xs rounded-full bg-success-container text-on-success-container text-label-sm';
+        alertBox.hidden = true;
+        lastActive.textContent = '2 hours ago';
+        actions.hidden = false;
+      } else if (state === 'deactivated') {
+        badge.textContent = 'Deactivated';
+        badge.className = 'px-sm py-xs rounded-full bg-error-container text-on-error-container text-label-sm';
+        alertBox.hidden = false;
+        alertText.textContent = 'This device has been deactivated remotely. Reading progress synced before revocation.';
+        lastActive.textContent = '10 Dec 2026';
+        actions.hidden = true;
+      } else {
+        badge.textContent = 'Inactive 90d';
+        badge.className = 'px-sm py-xs rounded-full bg-error-container text-on-error-container text-label-sm';
+        alertBox.hidden = false;
+        alertText.textContent = 'Automatically deactivated after 90 days of inactivity. Re-link via QR from your Primary device.';
+        lastActive.textContent = '15 Sep 2026 (91 days ago)';
+        actions.hidden = true;
+      }
+
+      const states = ['authorized', 'deactivated', 'inactive90'];
+      document.querySelectorAll('.dev-tab').forEach((btn, idx) => {
+        const active = states[idx] === state;
+        btn.className = active
+          ? "dev-tab flex-1 py-xs px-sm rounded-sm bg-surface text-on-surface text-label-sm font-medium border border-outline"
+          : "dev-tab flex-1 py-xs px-sm rounded-sm text-on-surface-variant text-label-sm font-medium";
+      });
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>17 · Book Reader — Manujothi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#174B3D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E6F4EC',
+        'on-primary-container': '#002018',
+        'accent': '#C6A15B',
+        'on-accent': '#271900',
+        'accent-container': '#FFEFD7',
+        'on-accent-container': '#412D00',
+        'background': '#FAF7F0',
+        'on-background': '#202C27',
+        'surface': '#FFFFFF',
+        'on-surface': '#202C27',
+        'surface-container-low': '#F5F1E8',
+        'surface-container': '#EFEAE0',
+        'on-surface-variant': '#67706B',
+        'outline': '#E3E6E1',
+        'outline-variant': '#C0C9C3',
+        'success': '#287A4B',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EC',
+        'on-success-container': '#00210E',
+        'error': '#B42318',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690001',
+        'reader-light-bg': '#FFFFFF',
+        'reader-light-text': '#202C27',
+        'reader-sepia-bg': '#F4ECD8',
+        'reader-sepia-text': '#3B2F23',
+        'reader-dark-bg': '#181C1A',
+        'reader-dark-text': '#E6E8E6',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'page': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'reader': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'nav-label': ['11px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'reader-sm': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'reader-md': ['19px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'reader-lg': ['20px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'regional-title': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'regional-body': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface-container-low font-body text-on-background">
+  <div id="reader-shell" class="min-h-[884px] w-full max-w-[440px] mx-auto bg-reader-light-bg text-reader-light-text flex flex-col justify-between transition-colors duration-state-change" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Native Status Bar -->
+    <div class="px-page pt-md pb-sm flex items-center justify-between opacity-75" aria-hidden="true">
+      <span data-design-text-token="label-md" class="text-label-md tabular-nums">9:41</span>
+      <div class="flex items-center gap-xs">
+        <span class="material-symbols-outlined text-[16px]">signal_cellular_alt</span>
+        <span class="material-symbols-outlined text-[16px]">wifi</span>
+        <span class="material-symbols-outlined text-[18px]">battery_full</span>
+      </div>
+    </div>
+
+    <!-- Top Reader Bar -->
+    <header class="px-page py-sm flex items-center justify-between border-b border-outline/60">
+      <a href="../16-book-details/BookDetails.html" aria-label="Exit reader" class="inline-flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container-low/40">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <div class="flex flex-col items-center">
+        <span data-design-text-token="label-lg" class="text-label-lg">Bhagavad Gita</span>
+        <span data-design-text-token="label-sm" class="text-label-sm opacity-75">Chapter 6 · The Yoga of Meditation</span>
+      </div>
+      <button type="button" onclick="toggleReaderBookmark(this)" aria-label="Bookmark page" class="inline-flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container-low/40">
+        <span class="material-symbols-outlined text-[22px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bookmark</span>
+      </button>
+    </header>
+
+    <!-- Distraction-Free Reading Canvas -->
+    <main class="flex-1 px-xl py-xl flex flex-col gap-lg">
+      <h1 data-design-text-token="title-lg" class="font-headline text-title-lg">Chapter 6: Dhyana Yoga</h1>
+
+      <p id="reader-p1" data-design-text-token="reader-md" class="reader-body text-reader-md text-pretty">
+        One who is serene, fearless, and steadfast in contemplation, holding the mind in quietness, discovers an inward stillness that remains undisturbed by passing circumstances.
+      </p>
+
+      <p id="reader-p2" data-design-text-token="reader-md" class="reader-body text-reader-md text-pretty">
+        <mark class="bg-accent-container text-on-accent-container px-xs rounded-sm">When the mind rests steady like a lamp in a windless place, clarity arises naturally from within.</mark>
+        Through gentle, regular practice rather than force, scattered attention gathers into calm awareness.
+      </p>
+
+      <!-- Inline Annotation Note -->
+      <aside class="border-l-2 border-accent pl-md py-xs">
+        <span data-design-text-token="label-sm" class="text-label-sm text-primary">Personal Note · Synced</span>
+        <p data-design-text-token="body-sm" class="text-body-sm opacity-80">Revisit this verse during morning reflection.</p>
+      </aside>
+
+      <p id="reader-p3" data-design-text-token="reader-md" class="reader-body text-reader-md text-pretty">
+        Neither excess nor severe deprivation leads to steadiness; balance in rest, nourishment, and daily action sustains a peaceful mind across every season of life.
+      </p>
+    </main>
+
+    <!-- Bottom Reader Controls -->
+    <footer class="px-page py-md border-t border-outline/60 flex flex-col gap-md">
+      <div class="flex items-center justify-between text-label-sm opacity-80">
+        <span data-design-text-token="label-sm" class="tabular-nums">Page 64 of 152</span>
+        <span data-design-text-token="label-sm" class="tabular-nums">42% · Synced</span>
+      </div>
+      <div class="w-full h-1 rounded-full bg-outline/50 overflow-hidden">
+        <div class="h-full bg-primary w-[42%]"></div>
+      </div>
+      <div class="flex items-center justify-around pt-xs">
+        <button type="button" onclick="document.getElementById(&#39;toc-sheet&#39;).showModal()" class="flex flex-col items-center gap-xs px-md py-xs">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">format_list_bulleted</span>
+          <span data-design-text-token="nav-label" class="text-nav-label">Contents</span>
+        </button>
+        <button type="button" class="flex flex-col items-center gap-xs px-md py-xs">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">ink_highlighter</span>
+          <span data-design-text-token="nav-label" class="text-nav-label">Highlight</span>
+        </button>
+        <button type="button" class="flex flex-col items-center gap-xs px-md py-xs">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">edit_note</span>
+          <span data-design-text-token="nav-label" class="text-nav-label">Notes</span>
+        </button>
+        <button type="button" onclick="document.getElementById(&#39;prefs-sheet&#39;).showModal()" class="flex flex-col items-center gap-xs px-md py-xs">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">text_fields</span>
+          <span data-design-text-token="nav-label" class="text-nav-label">Themes</span>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Table of Contents Bottom Sheet -->
+  <dialog id="toc-sheet" class="bg-surface text-on-surface border border-outline rounded-t-xl p-xl max-w-[440px] w-full mb-0 mt-auto">
+    <div class="flex items-center justify-between mb-lg">
+      <h2 data-design-text-token="title-md" class="text-title-md">Table of Contents</h2>
+      <button type="button" onclick="document.getElementById(&#39;toc-sheet&#39;).close()" aria-label="Close" class="text-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <ul class="flex flex-col gap-sm mb-lg">
+      <li class="py-sm border-b border-outline flex justify-between"><span class="text-body-sm">Chapter 1 · Arjuna&#39;s Dilemma</span><span class="text-label-sm text-on-surface-variant tabular-nums">p. 1</span></li>
+      <li class="py-sm border-b border-outline flex justify-between"><span class="text-body-sm">Chapter 2 · Path of Wisdom</span><span class="text-label-sm text-on-surface-variant tabular-nums">p. 14</span></li>
+      <li class="py-sm border-b border-outline flex justify-between text-primary font-semibold"><span class="text-body-sm">Chapter 6 · Yoga of Meditation</span><span class="text-label-sm tabular-nums">p. 64</span></li>
+      <li class="py-sm flex justify-between"><span class="text-body-sm">Chapter 12 · Path of Devotion</span><span class="text-label-sm text-on-surface-variant tabular-nums">p. 108</span></li>
+    </ul>
+  </dialog>
+
+  <!-- Reading Preferences Bottom Sheet (Light, Sepia, Dark + Adjustable 18-20px Size) -->
+  <dialog id="prefs-sheet" class="bg-surface text-on-surface border border-outline rounded-t-xl p-xl max-w-[440px] w-full mb-0 mt-auto">
+    <div class="flex items-center justify-between mb-lg">
+      <h2 data-design-text-token="title-md" class="text-title-md">Reading Preferences</h2>
+      <button type="button" onclick="document.getElementById(&#39;prefs-sheet&#39;).close()" aria-label="Close" class="text-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <div class="flex flex-col gap-lg mb-md">
+      <div class="flex flex-col gap-sm">
+        <span data-design-text-token="label-md" class="text-label-md text-on-surface-variant">Text Size</span>
+        <div class="grid grid-cols-3 gap-sm">
+          <button type="button" onclick="setReaderSize(&#39;sm&#39;, this)" class="size-btn min-h-[44px] rounded-md bg-surface text-on-surface border border-outline text-label-lg">18px</button>
+          <button type="button" onclick="setReaderSize(&#39;md&#39;, this)" class="size-btn min-h-[44px] rounded-md bg-surface text-on-surface border-2 border-primary text-label-lg">19px</button>
+          <button type="button" onclick="setReaderSize(&#39;lg&#39;, this)" class="size-btn min-h-[44px] rounded-md bg-surface text-on-surface border border-outline text-label-lg">20px</button>
+        </div>
+      </div>
+      <div class="flex flex-col gap-sm">
+        <span data-design-text-token="label-md" class="text-label-md text-on-surface-variant">Reader Theme</span>
+        <div class="grid grid-cols-3 gap-sm">
+          <button type="button" onclick="setReaderTheme(&#39;light&#39;)" class="min-h-[48px] rounded-md bg-reader-light-bg text-reader-light-text border-2 border-primary text-label-lg">Light</button>
+          <button type="button" onclick="setReaderTheme(&#39;sepia&#39;)" class="min-h-[48px] rounded-md bg-reader-sepia-bg text-reader-sepia-text border border-outline text-label-lg">Sepia</button>
+          <button type="button" onclick="setReaderTheme(&#39;dark&#39;)" class="min-h-[48px] rounded-md bg-reader-dark-bg text-reader-dark-text border border-outline text-label-lg">Dark</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    function toggleReaderBookmark(btn) {
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const filled = icon.style.fontVariationSettings.includes('1');
+      icon.style.fontVariationSettings = filled ? "'FILL' 0" : "'FILL' 1";
+    }
+    function setReaderSize(size, btn) {
+      document.querySelectorAll('.reader-body').forEach(p => {
+        p.classList.remove('text-reader-sm', 'text-reader-md', 'text-reader-lg');
+        p.classList.add('text-reader-' + size);
+      });
+      document.querySelectorAll('.size-btn').forEach(b => {
+        b.className = b === btn
+          ? "size-btn min-h-[44px] rounded-md bg-surface text-on-surface border-2 border-primary text-label-lg"
+          : "size-btn min-h-[44px] rounded-md bg-surface text-on-surface border border-outline text-label-lg";
+      });
+    }
+    function setReaderTheme(theme) {
+      const shell = document.getElementById('reader-shell');
+      shell.classList.remove('bg-reader-light-bg', 'text-reader-light-text', 'bg-reader-sepia-bg', 'text-reader-sepia-text', 'bg-reader-dark-bg', 'text-reader-dark-text');
+      if (theme === 'light') shell.classList.add('bg-reader-light-bg', 'text-reader-light-text');
+      if (theme === 'sepia') shell.classList.add('bg-reader-sepia-bg', 'text-reader-sepia-text');
+      if (theme === 'dark') shell.classList.add('bg-reader-dark-bg', 'text-reader-dark-text');
+      document.getElementById('prefs-sheet').close();
+    }
+  </script>
+
+
+</body></html>

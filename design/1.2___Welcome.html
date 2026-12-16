@@ -1,0 +1,202 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 · Splash / Welcome — Manujothi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="019fd87152509ba2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#174B3D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E6F4EC',
+        'on-primary-container': '#002018',
+        'accent': '#C6A15B',
+        'on-accent': '#271900',
+        'accent-container': '#FFEFD7',
+        'on-accent-container': '#412D00',
+        'background': '#FAF7F0',
+        'on-background': '#202C27',
+        'surface': '#FFFFFF',
+        'on-surface': '#202C27',
+        'surface-container-low': '#F5F1E8',
+        'surface-container': '#EFEAE0',
+        'on-surface-variant': '#67706B',
+        'outline': '#E3E6E1',
+        'outline-variant': '#C0C9C3',
+        'success': '#287A4B',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EC',
+        'on-success-container': '#00210E',
+        'error': '#B42318',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690001',
+        'reader-light-bg': '#FFFFFF',
+        'reader-light-text': '#202C27',
+        'reader-sepia-bg': '#F4ECD8',
+        'reader-sepia-text': '#3B2F23',
+        'reader-dark-bg': '#181C1A',
+        'reader-dark-text': '#E6E8E6',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'page': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'reader': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'nav-label': ['11px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'reader-sm': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'reader-md': ['19px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'reader-lg': ['20px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'regional-title': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'regional-body': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans:wght@400;500;600;700&amp;family=Noto+Sans+Tamil:wght@400;600&amp;family=Noto+Sans+Telugu:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface-container-low font-body text-on-background">
+  <div class="min-h-screen w-full max-w-[440px] mx-auto bg-background flex flex-col justify-between">
+    <!-- Native Status Bar -->
+    <div class="px-page pt-md pb-sm flex items-center justify-between text-on-surface" aria-hidden="true">
+      <span data-design-text-token="label-md" class="text-label-md tabular-nums">9:41</span>
+      <div class="flex items-center gap-xs">
+        <span class="material-symbols-outlined text-[16px]">signal_cellular_alt</span>
+        <span class="material-symbols-outlined text-[16px]">wifi</span>
+        <span class="material-symbols-outlined text-[18px]">battery_full</span>
+      </div>
+    </div>
+
+    <main class="flex-1 px-page py-lg flex flex-col justify-between gap-xl">
+      <!-- Brand Mark -->
+      <header class="flex flex-col items-center text-center gap-sm pt-sm">
+        <div class="w-14 h-14 rounded-lg bg-primary flex items-center justify-center border border-accent/40">
+          <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M16 7C12.5 5 8 5.2 5 6.8V24.5C8 23 12.5 23 16 25C19.5 23 24 23 27 24.5V6.8C24 5.2 19.5 5 16 7Z" stroke="#FAF7F0" stroke-width="1.75" stroke-linejoin="round"></path>
+            <path d="M16 7V25" stroke="#C6A15B" stroke-width="1.75" stroke-linecap="round"></path>
+            <circle cx="16" cy="4" r="1.5" fill="#C6A15B"></circle>
+          </svg>
+        </div>
+        <span data-design-text-token="title-md" class="font-headline text-title-md text-primary tracking-tight">Manujothi</span>
+      </header>
+
+      <!-- Editorial Visual & Introductory Carousel -->
+      <section class="flex flex-col items-center text-center gap-lg">
+        <div class="w-full aspect-[4/3] rounded-lg overflow-hidden border border-outline bg-surface">
+          <img id="slide-img" src="https://lh3.googleusercontent.com/aida/ALJJyrApFN6a4diHRoBrvc0bi5ihMCQWB0s-ivefV58zTaAoSu8RhZe-hbcFuQF24YoxtrvIGDUuXCNLxWS7q-Z0QmmW-4_Hdr_aW2bTiHvHSkhGgcOwea1PiiaQW_8vP-uTYDHaUwieu0YftJwJtU0DF9pYn0oJobJdH8LHE-ho86LEDC3uqE7zJhfQtpQk47tuRaiyurgK70fua1l57FWW7HUff3vNcTX6W06M6snkio62Z3gNGrfONPejjl_goxk" alt="Open book radiating gentle warm light" class="w-full h-full object-cover" data-stitch-original-src="7814c59aa6e72e14===../../images/onboarding_welcome.jpg">
+        </div>
+
+        <div class="flex flex-col gap-sm px-sm">
+          <h1 id="slide-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-background text-balance">A World of Wisdom Awaits You</h1>
+          <p id="slide-desc" data-design-text-token="body-lg" class="text-body-lg text-on-surface-variant text-pretty">Read timeless spiritual works and multilingual literature in a calm, distraction-free library.</p>
+        </div>
+
+        <!-- Carousel Indicators -->
+        <div class="flex items-center justify-center gap-sm" role="tablist" aria-label="Welcome highlights">
+          <button type="button" onclick="setSlide(0)" aria-label="Slide 1" class="slide-dot h-2 w-6 rounded-full bg-primary transition-all duration-state-change"></button>
+          <button type="button" onclick="setSlide(1)" aria-label="Slide 2" class="slide-dot h-2 w-2 rounded-full bg-outline-variant transition-all duration-state-change"></button>
+          <button type="button" onclick="setSlide(2)" aria-label="Slide 3" class="slide-dot h-2 w-2 rounded-full bg-outline-variant transition-all duration-state-change"></button>
+        </div>
+      </section>
+
+      <!-- Actions -->
+      <footer class="flex flex-col gap-md pb-lg">
+        <!-- COMPONENT: button-primary -->
+        <a href="../02-about-app/AboutApp.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm w-full min-h-[52px] px-xl rounded-md bg-primary text-on-primary font-label hover:opacity-90 transition-opacity duration-state-change">
+          <span data-design-text-token="label-lg" class="text-label-lg">Get Started</span>
+        </a>
+
+        <div class="flex items-center justify-center gap-xs min-h-[44px]">
+          <span data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">Already have an account?</span>
+          <a href="../07-sign-in/SignIn.html" data-design-text-token="label-lg" class="text-label-lg text-primary underline-offset-4 hover:underline">Sign In</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script data-stitch-original-script="7814c59aa6e72e14===../../images/onboarding_welcome.jpg|||32f4ab468dac48fb===../../images/onboarding_multilingual.jpg|||7814c59aa6e72e14===../../images/onboarding_welcome.jpg">
+    const slides = [
+      {
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrApFN6a4diHRoBrvc0bi5ihMCQWB0s-ivefV58zTaAoSu8RhZe-hbcFuQF24YoxtrvIGDUuXCNLxWS7q-Z0QmmW-4_Hdr_aW2bTiHvHSkhGgcOwea1PiiaQW_8vP-uTYDHaUwieu0YftJwJtU0DF9pYn0oJobJdH8LHE-ho86LEDC3uqE7zJhfQtpQk47tuRaiyurgK70fua1l57FWW7HUff3vNcTX6W06M6snkio62Z3gNGrfONPejjl_goxk",
+        title: "A World of Wisdom Awaits You",
+        desc: "Read timeless spiritual works and multilingual literature in a calm, distraction-free library."
+      },
+      {
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrBQG31HXvBNzrKyr2WPIdbtoZGyMs20ZkHuzdHywAZyLX-WVNM-D610Beym97sd2TEFbuMq5tfunmloMFNZQ2dHveTloDdfJZ_Ekim0Lp1RZeMpRm7y42rllOsa9Gk-ImkpZWteDcY-JtdCpeNHoX-Qe_vAUOnkqqZdilvWveTNIuANYs_gjfIik_7icYAznjNEmEOEfSyZ7f-oWG2S5zkqDrt-wj30ZqykwvckpgQ6yJzFD9pqG28OYY5RVr9K0ZyvOQ",
+        title: "Read in Your Native Script",
+        desc: "Explore curated editions in English, Tamil, and Telugu with comfortable typography for every age."
+      },
+      {
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrApFN6a4diHRoBrvc0bi5ihMCQWB0s-ivefV58zTaAoSu8RhZe-hbcFuQF24YoxtrvIGDUuXCNLxWS7q-Z0QmmW-4_Hdr_aW2bTiHvHSkhGgcOwea1PiiaQW_8vP-uTYDHaUwieu0YftJwJtU0DF9pYn0oJobJdH8LHE-ho86LEDC3uqE7zJhfQtpQk47tuRaiyurgK70fua1l57FWW7HUff3vNcTX6W06M6snkio62Z3gNGrfONPejjl_goxk",
+        title: "Synced Across Your Devices",
+        desc: "Pick up right where you left off with bookmarks, highlights, and reading progress saved seamlessly."
+      }
+    ];
+    function setSlide(idx) {
+      const s = slides[idx];
+      document.getElementById("slide-img").src = s.img;
+      document.getElementById("slide-title").textContent = s.title;
+      document.getElementById("slide-desc").textContent = s.desc;
+      document.querySelectorAll(".slide-dot").forEach((dot, i) => {
+        dot.className = i === idx
+          ? "slide-dot h-2 w-6 rounded-full bg-primary transition-all duration-state-change"
+          : "slide-dot h-2 w-2 rounded-full bg-outline-variant transition-all duration-state-change";
+      });
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04 · Language Selection — Manujothi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="019fd87152509ba2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#174B3D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E6F4EC',
+        'on-primary-container': '#002018',
+        'accent': '#C6A15B',
+        'on-accent': '#271900',
+        'accent-container': '#FFEFD7',
+        'on-accent-container': '#412D00',
+        'background': '#FAF7F0',
+        'on-background': '#202C27',
+        'surface': '#FFFFFF',
+        'on-surface': '#202C27',
+        'surface-container-low': '#F5F1E8',
+        'surface-container': '#EFEAE0',
+        'on-surface-variant': '#67706B',
+        'outline': '#E3E6E1',
+        'outline-variant': '#C0C9C3',
+        'success': '#287A4B',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EC',
+        'on-success-container': '#00210E',
+        'error': '#B42318',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690001',
+        'reader-light-bg': '#FFFFFF',
+        'reader-light-text': '#202C27',
+        'reader-sepia-bg': '#F4ECD8',
+        'reader-sepia-text': '#3B2F23',
+        'reader-dark-bg': '#181C1A',
+        'reader-dark-text': '#E6E8E6',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'page': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'reader': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'nav-label': ['11px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'reader-sm': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'reader-md': ['19px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'reader-lg': ['20px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'regional-title': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'regional-body': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans:wght@400;500;600;700&amp;family=Noto+Sans+Bengali:wght@400;600&amp;family=Noto+Sans+Devanagari:wght@400;600&amp;family=Noto+Sans+Gujarati:wght@400;600&amp;family=Noto+Sans+Gurmukhi:wght@400;600&amp;family=Noto+Sans+Kannada:wght@400;600&amp;family=Noto+Sans+Malayalam:wght@400;600&amp;family=Noto+Sans+Tamil:wght@400;600&amp;family=Noto+Sans+Telugu:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface-container-low font-body text-on-background">
+  <div class="min-h-screen w-full max-w-[440px] mx-auto bg-background flex flex-col">
+    <!-- Native Status Bar -->
+    <div class="px-lg pt-md pb-xs flex items-center justify-between text-on-surface" aria-hidden="true">
+      <span data-design-text-token="label-md" class="text-label-md tabular-nums">9:41</span>
+      <div class="flex items-center gap-xs">
+        <span class="material-symbols-outlined text-[16px]">signal_cellular_alt</span>
+        <span class="material-symbols-outlined text-[16px]">wifi</span>
+        <span class="material-symbols-outlined text-[18px]">battery_full</span>
+      </div>
+    </div>
+
+    <!-- Top Bar -->
+    <header class="px-lg py-xs flex items-center justify-between">
+      <a id="back-link" href="../03-about-registration/AboutRegistration.html" aria-label="Go back" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface border border-outline text-on-surface">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <div id="onboarding-progress" class="flex items-center gap-xs" aria-label="Onboarding step 3 of 3">
+        <span class="h-1.5 w-2 rounded-full bg-primary"></span>
+        <span class="h-1.5 w-2 rounded-full bg-primary"></span>
+        <span class="h-1.5 w-6 rounded-full bg-primary"></span>
+      </div>
+      <span id="preferences-badge" data-design-text-token="label-sm" class="hidden text-label-sm text-on-surface-variant">Preferences</span>
+      <div class="w-10"></div>
+    </header>
+
+    <main class="flex-1 px-lg pt-sm pb-xl flex flex-col gap-lg">
+      <div class="flex flex-col gap-xs">
+        <div class="flex items-center justify-between gap-sm">
+          <h1 id="page-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-background text-balance">Choose Your Languages</h1>
+          <span id="lang-counter" data-design-text-token="label-sm" class="shrink-0 px-md py-xs rounded-full bg-primary-container text-primary text-label-sm tabular-nums border border-primary/20" aria-live="polite">1 of 3 selected</span>
+        </div>
+        <p id="page-desc" data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant text-pretty">Select up to 3 preferred languages for reading and collections. You can change them anytime in Profile Settings.</p>
+      </div>
+
+      <!-- Removable Selected Language Chips -->
+      <div id="selected-chips" class="flex flex-wrap items-center gap-sm min-h-8" aria-label="Selected languages">
+        <!-- Rendered from selectedIds -->
+      </div>
+
+      <!-- Spacious 2-Column, 5-Row Multi-Select Language Grid -->
+      <div id="language-grid" class="grid grid-cols-2 gap-md" role="group" aria-label="Preferred reading languages (select up to 3)">
+        <!-- Rendered from LANGUAGES config -->
+      </div>
+
+      <p data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant text-center">More regional languages will be added in future releases.</p>
+    </main>
+
+    <!-- Fixed Bottom Action within Safe Area -->
+    <footer class="sticky bottom-0 bg-background border-t border-outline px-lg pt-md pb-xl">
+      <!-- COMPONENT: button-primary -->
+      <button id="continue-btn" type="button" onclick="submitSelection()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm w-full min-h-[52px] px-xl rounded-md bg-primary text-on-primary font-label hover:opacity-95 transition-opacity duration-state-change disabled:opacity-45 disabled:cursor-not-allowed">
+        <span id="primary-btn-label" class="text-[14px] font-semibold">Continue</span>
+      </button>
+    </footer>
+  </div>
+
+  <script>
+    const MAX_SELECTION = 3;
+    const STORAGE_KEY = 'manujothi_preferred_languages';
+    const params = new URLSearchParams(window.location.search);
+    const isPreferencesMode = params.get('mode') === 'preferences';
+    const isFreeOrigin = params.get('from') === 'free';
+    const profileReturnUrl = isFreeOrigin
+      ? '../42-free-profile/FreeMemberProfile.html'
+      : '../18-my-profile/MyProfile.html';
+
+    // Extensible language registry for current and future releases
+    const LANGUAGES = [
+      { id: 'en', native: 'English', label: 'English', lang: 'en', fontClass: 'font-body' },
+      { id: 'ta', native: 'தமிழ்', label: 'Tamil', lang: 'ta', fontClass: 'font-regional' },
+      { id: 'te', native: 'తెలుగు', label: 'Telugu', lang: 'te', fontClass: 'font-regional' },
+      { id: 'hi', native: 'हिन्दी', label: 'Hindi', lang: 'hi', fontClass: 'font-regional' },
+      { id: 'mr', native: 'मराठी', label: 'Marathi', lang: 'mr', fontClass: 'font-regional' },
+      { id: 'bn', native: 'বাংলা', label: 'Bengali', lang: 'bn', fontClass: 'font-regional' },
+      { id: 'kn', native: 'ಕನ್ನಡ', label: 'Kannada', lang: 'kn', fontClass: 'font-regional' },
+      { id: 'ml', native: 'മലയാളം', label: 'Malayalam', lang: 'ml', fontClass: 'font-regional' },
+      { id: 'gu', native: 'ગુજરાતી', label: 'Gujarati', lang: 'gu', fontClass: 'font-regional' },
+      { id: 'pa', native: 'ਪੰਜਾਬੀ', label: 'Punjabi', lang: 'pa', fontClass: 'font-regional' }
+    ];
+
+    function loadInitialSelection() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+        if (Array.isArray(saved) && saved.length > 0) {
+          return new Set(saved.slice(0, MAX_SELECTION).filter(id => LANGUAGES.some(l => l.id === id)));
+        }
+      } catch (e) {}
+      return new Set(['en']);
+    }
+
+    const selectedIds = loadInitialSelection();
+
+    function applyVariantMode() {
+      const backLink = document.getElementById('back-link');
+      const progress = document.getElementById('onboarding-progress');
+      const prefBadge = document.getElementById('preferences-badge');
+      const title = document.getElementById('page-title');
+      const desc = document.getElementById('page-desc');
+      const btnLabel = document.getElementById('primary-btn-label');
+
+      if (isPreferencesMode) {
+        document.title = 'Language Preferences — Manujothi';
+        backLink.href = profileReturnUrl;
+        progress.classList.add('hidden');
+        prefBadge.classList.remove('hidden');
+        title.textContent = 'Language Preferences';
+        desc.textContent = 'Update up to 3 preferred languages for Home and Library. Reading progress, bookmarks, and annotations are preserved.';
+        btnLabel.textContent = 'Save Changes';
+      }
+    }
+
+    function renderLanguages() {
+      const chipsContainer = document.getElementById('selected-chips');
+      const grid = document.getElementById('language-grid');
+      const counter = document.getElementById('lang-counter');
+      const continueBtn = document.getElementById('continue-btn');
+
+      const count = selectedIds.size;
+      const maxReached = count >= MAX_SELECTION;
+
+      counter.textContent = `${count} of ${MAX_SELECTION} selected`;
+      continueBtn.disabled = count === 0;
+
+      if (count === 0) {
+        chipsContainer.innerHTML = `<span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant">Select at least 1 language below</span>`;
+      } else {
+        chipsContainer.innerHTML = Array.from(selectedIds).map(id => {
+          const lang = LANGUAGES.find(l => l.id === id);
+          if (!lang) return '';
+          return `
+            <button
+              type="button"
+              onclick="toggleLanguage('${lang.id}')"
+              aria-label="Remove ${lang.label}"
+              class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-primary-container border border-primary/30 text-primary hover:bg-primary/10 transition-colors duration-state-change"
+            >
+              <span data-design-text-token="label-sm" class="${lang.fontClass} text-label-sm leading-none" lang="${lang.lang}">${lang.native}</span>
+              <span class="material-symbols-outlined text-[15px]" aria-hidden="true">close</span>
+            </button>
+          `;
+        }).join('');
+      }
+
+      grid.innerHTML = LANGUAGES.map(lang => {
+        const isSelected = selectedIds.has(lang.id);
+        const isDisabled = !isSelected && maxReached;
+
+        const cardStyle = isSelected
+          ? 'bg-primary-container border-2 border-primary'
+          : isDisabled
+            ? 'bg-surface border border-outline opacity-45 cursor-not-allowed'
+            : 'bg-surface border border-outline hover:border-primary/50';
+
+        const iconName = isSelected ? 'check_box' : 'check_box_outline_blank';
+        const iconClass = isSelected ? 'text-primary' : 'text-outline-variant';
+        const fillStyle = isSelected ? "font-variation-settings: 'FILL' 1;" : "font-variation-settings: 'FILL' 0;";
+
+        return `
+          <button
+            type="button"
+            onclick="toggleLanguage('${lang.id}')"
+            role="checkbox"
+            aria-checked="${isSelected}"
+            ${isDisabled ? 'disabled aria-disabled="true"' : ''}
+            class="lang-card w-full min-h-[88px] rounded-md p-lg flex items-center justify-between gap-sm text-left transition-colors duration-state-change ${cardStyle}"
+          >
+            <div class="flex flex-col gap-xs min-w-0">
+              <span class="${lang.fontClass} text-[20px] leading-[26px] font-semibold text-on-surface truncate" lang="${lang.lang}">${lang.native}</span>
+              <span data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant truncate">${lang.label}</span>
+            </div>
+            <span class="material-symbols-outlined shrink-0 text-[22px] ${iconClass}" style="${fillStyle}" aria-hidden="true">${iconName}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function toggleLanguage(id) {
+      if (selectedIds.has(id)) {
+        selectedIds.delete(id);
+      } else if (selectedIds.size < MAX_SELECTION) {
+        selectedIds.add(id);
+      }
+      renderLanguages();
+    }
+
+    function submitSelection() {
+      if (selectedIds.size === 0) return;
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(selectedIds)));
+      } catch (e) {}
+
+      if (isPreferencesMode) {
+        window.location.href = profileReturnUrl + '?saved=languages';
+      } else {
+        window.location.href = '../05-membership-selection/FreeVsPremium.html';
+      }
+    }
+
+    applyVariantMode();
+    renderLanguages();
+  </script>
+
+
+</body></html>
